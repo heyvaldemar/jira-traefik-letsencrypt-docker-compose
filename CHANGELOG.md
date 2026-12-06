@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.8.36] - 2026-12-06
+
 ### Security
 
 - **`atlassian/jira-software:11.3.15` was rebuilt upstream**; the pin moved from `sha256:b12786fe57cb…` to `sha256:8c57d52e89e9…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -517,7 +521,8 @@ v1.2.0.
 
 - Shellcheck findings in both restore scripts.
 
-[Unreleased]: https://github.com/heyvaldemar/jira-traefik-letsencrypt-docker-compose/compare/v1.8.35...HEAD
+[Unreleased]: https://github.com/heyvaldemar/jira-traefik-letsencrypt-docker-compose/compare/v1.8.36...HEAD
+[1.8.36]: https://github.com/heyvaldemar/jira-traefik-letsencrypt-docker-compose/compare/v1.8.35...v1.8.36
 [1.8.35]: https://github.com/heyvaldemar/jira-traefik-letsencrypt-docker-compose/compare/v1.8.34...v1.8.35
 [1.8.34]: https://github.com/heyvaldemar/jira-traefik-letsencrypt-docker-compose/compare/v1.8.33...v1.8.34
 [1.8.33]: https://github.com/heyvaldemar/jira-traefik-letsencrypt-docker-compose/compare/v1.8.32...v1.8.33
