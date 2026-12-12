@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`atlassian/jira-software:11.3.15` was rebuilt upstream**; the pin moved from `sha256:4c82079bdee2…` to `sha256:660beaa3dbe8…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.8.38] - 2026-12-12
 
