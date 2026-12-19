@@ -8,7 +8,7 @@
 x-images:
   traefik: &traefik-image ${TRAEFIK_IMAGE_TAG:-traefik:${TRAEFIK_IMAGE_VERSION:-3.8@sha256:a1e9a176df2755977f22a6bc94c041180f5202c6ba15eb85942398dca19a9e3d}}
   postgres: &postgres-image ${JIRA_POSTGRES_IMAGE_TAG:-postgres:${JIRA_POSTGRES_IMAGE_VERSION:-15@sha256:dc4093953f104054d485ef4829eb20b7e72d7aec8851de75408333d4002f9dcd}}
-  jira: &jira-image ${JIRA_IMAGE_TAG:-atlassian/jira-software:${JIRA_IMAGE_VERSION:-11.3.15@sha256:81c145f68f27f0bd68389cd9bc95147914342cddede1ec33f37a4087f084815b}}
+  jira: &jira-image ${JIRA_IMAGE_TAG:-atlassian/jira-software:${JIRA_IMAGE_VERSION:-11.3.15@sha256:c68e6ec817518102b307427f4d4f081e5ffcf1c5b527005d7248a6c892e2abca}}
 
 networks:
   jira-network:
